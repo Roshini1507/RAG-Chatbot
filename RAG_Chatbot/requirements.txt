@@ -1,0 +1,7 @@
+
+langchain
+streamlit
+pinecone-client
+openai
+pypdf
+python-dotenv
